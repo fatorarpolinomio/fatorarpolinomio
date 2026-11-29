@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200§ion=header&text=Lucas%20Neves%20Souza&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=B.Sc.%20Computer%20Information%20Systems%20%40%20EACH-USP&descSize=16&descAlignY=60&animation=fadeIn" alt="Lucas Neves Souza" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1000&color=5EEAD4¢er=true&vCenter=true&width=640&lines=Markov+Decision+Processes+%26+Reinforcement+Learning;Serious+Games+for+Clinical+%26+Cognitive+Treatment;Low-level+Simulation+%26+Game+Systems+in+C%2B%2B+and+C" alt="Typing SVG" />
-</a>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lucas%20Neves%20Souza&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=MDPs%20%C2%B7%20Reinforcement%20Learning%20%C2%B7%20Serious%20Games%20%C2%B7%20Systems&descSize=16&descAlignY=60&animation=fadeIn" alt="Lucas Neves Souza" width="100%"/>
 
 [![EACH-USP](https://img.shields.io/badge/EACH--USP-Information%20Systems-1094AB?style=for-the-badge)](https://www5.usp.br/)
 [![FAPESP](https://img.shields.io/badge/FAPESP-Undergraduate%20Research-B8002A?style=for-the-badge)](https://fapesp.br/)
@@ -51,5 +45,5 @@
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100§ion=footer" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" width="100%"/>
 </div>
