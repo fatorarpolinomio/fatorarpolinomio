@@ -8,7 +8,7 @@
 
 <br/>
 
-[![EACH-USP](https://img.shields.io/badge/EACH--USP-Information%20Systems-161b22?style=for-the-badge&logo=atom&logoColor=5EEAD4)](https://www5.usp.br/)
+[![EACH-USP](https://img.shields.io/badge/EACH--USP-Computer%20Information%20Systems-161b22?style=for-the-badge&logo=atom&logoColor=5EEAD4)](https://www5.usp.br/)
 [![FAPESP](https://img.shields.io/badge/FAPESP-Undergraduate%20Research-161b22?style=for-the-badge&logo=atom&logoColor=5EEAD4)](https://fapesp.br/)
 
 <br/>
