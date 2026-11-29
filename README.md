@@ -29,7 +29,7 @@
 | **[`Caça às Cores`](https://github.com/fatorarpolinomio/ciatec-game-caca-as-cores)** | `C#` `Unity` `WebGL` | Cognitive serious game for therapeutic assessment engineered with *ScriptableObjects*, factory patterns, EditMode unit test suites, formal SGDD specifications, and automated viewport validation. |
 | **[`Ritmo`](https://github.com/fatorarpolinomio/ciatec-game-n-back-beat)** | `C#` `Unity` `FastAPI` | 2D cognitive serious game built around an audio-visual *N-back* memory mechanic, modular *ScriptableObject* architecture, and a Python/FastAPI telemetry backend for player-state evaluation. |
 | **[`Sapphiron`](https://github.com/ConwayUSP/Sapphiron)** | `C++` `Markdown` | Structured C++ and Object-Oriented Programming curriculum authored for Conway-USP, covering manual memory management, pointers, templates, polymorphism, answer keys, and a capstone project. |
-| **[`Somewhere in a Spaceship`](https://github.com/ConwayUSP/Somewhere-in-a-Spaceship)** | `C++` `Raylib` | 2D sci-fi RPG built for Conway Jam featuring multi-act narrative progression, hitbox combat mechanics, sprite state machines, and dynamic audio management. |
+| **[`Somewhere in a Spaceship`](https://github.com/ConwayUSP/spaceship)** | `C++` `Raylib` | 2D sci-fi RPG built for Conway Jam featuring multi-act narrative progression, hitbox combat mechanics, sprite state machines, and dynamic audio management. |
 
 ---
 
